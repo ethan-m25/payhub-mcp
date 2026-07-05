@@ -1,0 +1,12 @@
+name = "payhub-mcp"
+main = "src/index.js"
+compatibility_date = "2025-01-01"
+account_id = "a428beb5edaf4be6aa308f5c9ddb6ef6"
+workers_dev = true
+
+[[routes]]
+pattern = "mcp.payhub.fyi/*"
+zone_name = "payhub.fyi"
+
+[observability]
+enabled = true
